@@ -17,13 +17,6 @@ and prepare for my Programming Fundamentals exam as well as my future career.
 
 More topics (like structures) will show up here as I get to them.
 
-## How to run
-
-```bash
-gcc filename.c -o filename
-./filename
-```
-
 ## Feedback
 
 Thank you for visiting my repo! I'm still learning, so if you see something that could be written better, please let me know. 
