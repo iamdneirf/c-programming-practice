@@ -1,7 +1,5 @@
 # Hi there! Welcome to my C practice repository
 
-I'm currently a student at **King Mongkut's Institute of Technology Ladkrabang (KMITL)**
-
 I haven't been coding for very long, so I created this repository to save my C programming practice, learn Git/GitHub, 
 and prepare for my Programming Fundamentals exam as well as my future career.
 
